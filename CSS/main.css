@@ -1,0 +1,59 @@
+body{
+    /* background-color: bisque; */
+    /* background-image: url("../HTML/images/img1 (3).jpg"); */
+    /* background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWpf3yGO8yrx-bNyWiMnqly-tWCljQYhk6pwZ_SCgE5g&s=10"); */
+    /* background-size: cover; */
+    background-size: contain;
+    /* background-size: auto; */
+    /* background-size: fill; */
+    /* background-size: 100% 100%; */
+    /* background-repeat: repeat-x; */
+    /* background-repeat: repeat-y; */
+    background-repeat: no-repeat;
+    /* background-position: center; */
+    /* background-position: right; */
+    background-position: left;
+    /* background-attachment: scroll; */
+    background-attachment: fixed;
+}
+img{
+    height: 200px;
+    width: 200px;
+}
+
+.child{
+    border: 2px solid red ;
+    padding: 20px 20px 20px 20px;
+}
+h1{
+    background-color: beige;
+    border: 1px solid red;
+    padding: 20px 30px ;
+    margin-top: 400px;
+}
+.p1{
+    background-color: aquamarine;
+    border: 1px solid red;
+    padding-top: 30px;
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-bottom:40px ;
+    margin-right: 50px;
+
+}
+.p2{
+    background-color: rgb(21, 172, 122);
+    border: 1px solid red;
+    padding: 50px;
+    margin-left: 70px;
+    margin-bottom: 120px;
+    
+}
+.para3{
+    border: 1px solid red;
+    background-color: rgb(221, 168, 143);
+    padding: 20px 20% 0px 20rem;
+/* margin: 40px 50px 50px 0px ; */
+margin: auto;
+    
+}
