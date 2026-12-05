@@ -21,3 +21,89 @@ img{
     font-weight: 900;
     font-size: 40px;
 }
+.border-div{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(182, 239, 192);
+    /* border-width: 5px;
+    border-style: solid;
+    border-color: #fcd; */
+    /* border: 2px solid red; */
+    border-top: 2px solid red;
+    border-right: 2px solid rgb(47, 255, 0);
+    border-bottom: 2px solid rgb(102, 0, 255);
+    border-left: 2px solid rgb(223, 144, 152);
+    /* border-radius: 50px 140px 550px 170px; */
+    border-radius: 50%;
+    
+}
+.para-one{
+    /* text-decoration: underline; */
+    /* text-transform: capitalize; */
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+    /* text-transform: none; */
+    text-indent: 200px;
+    word-spacing: 10px;
+    line-height: 50px;
+    letter-spacing: 2px;
+    white-space:none;
+}
+.para-span{
+    text-decoration: overline;
+}
+.para-span-2{
+    background-color: bisque;
+    border: 10px soild transparent;
+  
+}
+#rupee{
+    text-decoration: line-through;
+}
+#text-prop-div{
+    background-color: blanchedalmond;
+    height: 400px;
+    width: 300px;
+    padding: 30px;
+    margin-top: 20px;
+    /* text-align: center; */
+    /* text-align: left; */
+    /* text-align: right; */
+    /* text-justify: right; */
+    direction: ltr;
+    overflow: hidden;
+    border: 10px solid transparent;
+    border-image-source: url("../HTML/images/img1 (4).jpg");
+    border-image-width: 10px;
+    border-image-slice: 30;
+    color: brown;
+}
+.section-five{
+    background-color: aquamarine;
+    /* width: 100%; */
+    padding: 30px;
+}
+.box{
+    border: 1px solid red;
+    height: 100px;
+    width: 150px;
+    margin: 5px;
+}
+#box-1{
+    /* text-shadow: -1px -5px 1px pink; */
+    /* font-weight: bold;
+    font-weight: bolder;
+    font-weight: normal; */
+    font-weight: 900;
+    /* font-size: 11px;  */
+    /* font-size: 1rem;  */
+    font-size: 1em;
+    font-size: 100%; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif,
+    ;
+font-style: italic;
+font-style: oblique;
+font-style: normal;
+font-variant: small-caps;
+font-variant: normal;
+}
