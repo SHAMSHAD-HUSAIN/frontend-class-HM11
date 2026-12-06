@@ -1,0 +1,73 @@
+body{
+    background-color: bisque;
+}
+.container{
+    background-color: gray;
+    /* padding: 40px; */
+    height: 600px;
+    display: flex;
+    /* flex-direction: column; */
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+    /* justify-content: center; */
+    justify-content: start;
+    /* justify-content: end; */
+    /* justify-content:space-between; */
+    /* justify-content:space-around; */
+    /* justify-content:end;
+    align-items: start; */
+    /* align-items: center; */
+    /* align-items: end; */
+    /* flex-wrap: wrap-reverse; */
+    flex-wrap: wrap;
+    /* row-gap: 10px;
+    column-gap: 10px; */
+    gap: 20px;
+    /* align-content: center; */
+    
+
+
+}
+.box-child{
+    height: 150px;
+    width: 150px;
+    /* margin:2px */
+  
+}
+#box-1{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    /* align-content: end; */
+    /* align-items: end; */
+    /* align-self: center; */
+   
+}
+#box-2{
+    background-color: rgb(215, 21, 21);
+    order: 1;
+  
+}#box-3{
+    background-color: rgb(1, 181, 58);
+  
+}#box-4{
+    background-color: rgb(49, 13, 80);
+    flex-grow: 2;
+   
+}#box-5{
+    background-color: rgb(90, 89, 114);
+ 
+}
+#box-6{
+    background-color: rgb(146, 83, 173);
+  
+}#box-7{
+    background-color: rgb(162, 200, 150);
+    /* flex-shrink: 4; */
+   
+}#box-8{
+    background-color: rgb(71, 78, 8);
+    order: 3;
+ 
+}

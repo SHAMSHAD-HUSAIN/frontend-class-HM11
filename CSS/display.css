@@ -1,0 +1,32 @@
+.container{
+    background-color: gray;
+    padding: 20px;
+    /* display: inline; */
+    /* height: 400px; */
+}
+.box-child{
+    height: 50px;
+    width: 200px;
+    /* display: inline; */
+    display: inline-block;
+    color: beige;
+    margin-top: 2px;
+    padding: 5px;
+}
+#box-1{
+    background-color: black;
+}
+#box-2{
+    background-color: rgb(215, 21, 21);
+}#box-3{
+    background-color: rgb(1, 181, 58);
+    display: none;
+}#box-4{
+    background-color: rgb(49, 13, 80);
+}#box-5{
+    background-color: rgb(197, 214, 39);
+}#box-6{
+    background-color: rgb(20, 173, 228);
+}#box-7{
+    background-color: rgb(228, 131, 20);
+}

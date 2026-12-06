@@ -1,0 +1,56 @@
+body{
+    background-color: bisque;
+    /* padding: 50px; */
+}
+.container{
+    background-color: gray;
+    padding: 40px;
+    z-index: -1;
+
+}
+.box-child{
+    height: 150px;
+    width: 150px;
+    margin:2px
+  
+}
+#box-1{
+    background-color: black;
+    background-image: url("../HTML/images/img1 (4).jpg");
+    background-size: contain;
+    /* margin-left: 300px; */
+    /* margin-top: 500px; */
+    position: relative;
+    top: 400px;
+    left: 200px;
+    z-index: 10000;
+}
+#box-2{
+    background-color: rgb(215, 21, 21);
+    position:absolute ;
+    top: 70px;
+    left: 300px;
+    z-index: 2;
+}#box-3{
+    background-color: rgb(1, 181, 58);
+    position: fixed;
+    left: 900px;
+    top: 400px;
+}#box-4{
+    background-color: rgb(49, 13, 80);
+    position: relative;
+    left: 300px;
+    z-index: 3;
+}#box-5{
+    background-color: rgb(197, 214, 39);
+     position: relative;
+    left: 250px;
+    top: -10px;
+    z-index: 4;
+}
+.navbar{
+position: sticky;
+top: 20px;
+background-color: green;
+padding: 20px;
+}
