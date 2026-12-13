@@ -1,0 +1,48 @@
+.container{
+    display: grid;
+  grid-template-columns: 1fr 1f 1fr 1fr;
+  grid-template-rows: 100px 60px 300px 80px;
+    grid-template-areas:
+    "header header header header"
+    "nav nav nav img"
+    "sidebar main advertisement  img"
+    "footer footer footer footer"
+    ;
+    gap: 2px;
+}
+.header{
+    grid-area: header;
+    background-color: rgb(207, 158, 158);
+}
+.nav{
+    grid-area: nav;
+    background-color: rgb(176, 8, 8);
+}
+.img{
+    grid-area: img;
+    background-color: darkorange;
+}
+.sidebar{
+    grid-area: sidebar;
+    background-color: rgb(35, 193, 21);
+}
+.main{
+    grid-area: main;
+    background-color: rgb(143, 19, 108);
+}
+.advertisement{
+    grid-area: advertisement;
+    background-color: blue;
+}
+.footer{
+    grid-area: footer;
+    background-color: chocolate;
+}
+
+.header,.nav,.sidebar,.main,.advertisement,.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
