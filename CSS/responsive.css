@@ -1,0 +1,156 @@
+   *{
+    box-sizing: border-box;
+   }
+
+.box{
+    width: 400px;
+    height: 150px;
+    background: orange;
+}
+
+.box2{
+    width: 80%;
+    height: 150px;
+    background: orange;
+    margin-top: 10px;
+}
+.box3{
+    width: 90vw;
+    height: 100vh;
+    background: skyblue;
+    margin-top: 20px;
+}
+
+/* @media(condition){
+    <!-- css properties  -->
+   } */
+
+   .box4{
+    width: 300px;
+    height: 150px;
+    background: blue;
+    margin-top: 10px;
+   }
+
+   @media(max-width:600px){
+    .box4{
+        background-color: red;
+
+    }
+   }
+
+   /* max-width vs min-width */
+
+   @media(min-width:600px){
+    .box3{
+       height: 150px;
+       background: pink;
+
+    }
+    .box2{
+        background-color: black;
+    }
+   }
+
+
+
+   @media(max-width:1024px){
+    /* tablet  */
+   }
+
+   @media(max-width:768px){
+    /* mobile  */
+   }
+    @media(max-width:768px){
+    /* mobile  */
+   }
+    @media(max-width:480px){
+    /* small mobile  */
+   }
+
+
+.container{
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+.card{
+flex: 1;
+    padding: 30px;
+    background:  royalblue;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* tablet  */
+@media(max-width:900px){
+    .container{
+        flex-wrap: wrap;
+
+    }
+    .card{
+        flex: 1 1 40%;
+
+    }
+
+}
+/* mobile */
+@media(max-width:600px){
+    .container{
+        flex-direction: column;
+
+    }
+    .card{
+        width: 100%;
+    }
+  
+
+}
+
+
+.grid-container{
+    display: grid;
+    /* grid-template-columns: repeat(3,1fr); */
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    /* grid-template-columns: repeat(auto-fit,minmax(min(100%,250px))); */
+
+    gap: 15px;
+    margin-top: 40px;
+
+}
+.grid-box{
+    background: tomato;
+    padding: 30px;
+    color: white;
+    text-align: center;
+
+}
+/* @media(max-width:900px){
+    .grid-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width:600px){
+    .grid-container{
+        grid-template-columns: 1fr;
+    }
+} */
+
+.img-container{
+    width: 600px;
+    margin-top: 20px;
+}
+.my-img{
+    /* width: 800px; */
+    max-width: 100%;
+    height: auto;
+}
+/* .img-container .my-img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+
+
+} */
+
